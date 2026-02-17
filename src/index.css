@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@keyframes gradientMove {
+  0% { background-position: 0% }
+  100% { background-position: 200% }
+}
+
+.animate-gradient {
+  animation: gradientMove 3s linear infinite;
+}
